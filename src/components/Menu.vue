@@ -4,6 +4,7 @@ const menu = [ {
     Image:"/images/menu/fruits 1.jpg",
     
     description:" tropicalfruits",
+    longdescription:"a blend of tropical fruits",
     price:"200",
     category:"dessert"
     
@@ -16,6 +17,7 @@ const menu = [ {
     Image:"/images/menu/cakeq.jpg",
     
     description:" cake",
+    longdescription:"chocolate cake with vanilla frosting",
     price:"250",
     category:"dessert"
     
@@ -25,6 +27,7 @@ const menu = [ {
     Image:"/images/menu/drinks3.jpg",
     
     description:"blend of tropical fruits",
+    longdescription:"a blend of tropical fruits with sprite",
     price:"350",
     category:"drinks"
     
@@ -34,6 +37,7 @@ const menu = [ {
     Image:"/images/menu/drink.jpg",
     
     description:"mix of jackdaniels and sprite with lime",
+    longdescription:"a mix of jackdaniels and sprite with lime",
     price:"1500",
     category:"drinks"
     
@@ -44,6 +48,7 @@ const menu = [ {
     Image:"/images/menu/cookies.jpg",
     
     description:"spring cookies",
+    longdescription:"delicious spring cookies",
     price:"230",
     category:"dessert"
     
@@ -53,6 +58,7 @@ const menu = [ {
     Image:"/images/menu/pasta.jpg",
     
     description:"chainese noodles",
+    longdescription:"delicious chainese noodles with vegetables",   
     price:"300",
     category:"pasta"
     
@@ -62,6 +68,7 @@ const menu = [ {
     Image:"/images/menu/fruits 1.jpg",
     
     description:"american fries and a burger with cheese",
+    longdescription:"american fries and a burger with cheese",
     price:"1500",
     category:" fastfood"
     
@@ -71,6 +78,7 @@ const menu = [ {
     Image:"/images/menu/pizzain oven.jpg",
     
     description:"italian pizza with cheese and pepperoni",
+    longdescription:"delicious italian pizza with cheese and pepperoni",    
     price:"1500",
     category:" fastfood"
     
@@ -80,6 +88,7 @@ const menu = [ {
     Image:"/images/menu/pizza.jpg",
     
     description:"american pizza with cheese and beefchunks",
+    longdescription:"delicious american pizza with cheese and beefchunks",  
     price:"1500",
     category:" fastfood"
     
@@ -90,6 +99,7 @@ const menu = [ {
     Image:"/images/menu/food1 drink.jpg",
     
     description:"english lunch with drinks",
+    longdescription:"delicious english lunch with drinks",
     price:"1500",
     category:" food"
     
@@ -100,6 +110,7 @@ const menu = [ {
     Image:"/images/menu/fruirts2.jpg",
     
     description:"fresh fruits salad",
+    longdescription:"fresh fruits salad with honey and lemon",
     price:"500",
     category:" healthy"
     
