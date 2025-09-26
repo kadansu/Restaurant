@@ -1,22 +1,17 @@
 <script setup>
- const menuitem ={ 
-    name:"italian pizza",    
-    Image:"/images/menu/pizzain oven.jpg",
-    description:"italian pizza with cheese and pepperoni",
-    long:"delicious italian pizza with cheese and pepperoni",
-    price:"1500",
-    category:" fastfood"
-
-                 }  
+import { useMenuStore } from '@/stores/menu';
+const menuStore = useMenuStore()
+ const menuItem =menuStore.selectedMenuItem 
+  
 
 </script>
 <template>      
-   <v-container fluid class = "dflex fill height" align ="center">
+   <v-container fluid class = "dflex fill height" >
           
         <v-row>
             <v-col md="6" >
                 <v-card class = "pa-6 rounded-ig" justify="center"> 
-                    <v-img src="/images/menu/pizzain oven.jpg" height="400" class="rounded-lg"></v-img> 
+                    <v-img :src=" menuItem.Image"  cover height="500"></v-img> 
                 
                  
                      </v-card>
@@ -24,14 +19,46 @@
             </v-col>
             <v-col md ="6"> 
             <v-card class = "pa-6 rounded-ig" justify="center"> 
-                <v-card-title > {{ menuitem.name}}</v-card-title>
-                <v-card-subtitle> {{ menuitem.price}}</v-card-subtitle>
-                <v-card-text> {{ menuitem.description}}</v-card-text> 
-                <v-card-text>  Quantity <v-text-field>  </v-text-field></v-card-text>
-                <v-card-actions> <v-btn color="lime-accent-4"> Order Now</v-btn> </v-card-actions>
-                  </v-card>  
+                <v-card-title > {{ menuItem.name}}</v-card-title>
+                <v-card-subtitle> {{ menuItem.price}}</v-card-subtitle>
+                <v-card-text> {{ menuItem.description}}</v-card-text> 
+                <v-card-text> {{ menuItem.longDescription}}</v-card-text> 
+                
+                <v-card-text>
+                    <v-row>
+                    <v-col md="2">Quantity</v-col>
+                    <v-col md="4">
+                        <v-number-input
+                          control-variant="split"
+                          density="compact"
+                          :min="1"
+                          :max="10"
+                        >
+                        </v-number-input>
+                    </v-col>
+                </v-row>
+                    <!-- Quantity <v-text-field></v-text-field> -->
+                </v-card-text>
+                    <v-card-actions>
+                        <v-btn color="lime-accent-4" variant="elevated">Order</v-btn>
+                         <v-btn color="lime-accent-4" to =" /Menu">Back</v-btn>
+                    </v-card-actions>
+                </v-card>
+                   <v-card class="pa-6 mt-3 rounded-lg">
+                    <v-card-title >Reviews</v-card-title>
+                    <v-rating
+                    hover
+                    :length="5"
+                    :size="43"
+                    :model-value="4"
+                    color="primary"
+                    active-color="warning"
+                    />
+                </v-card>
             </v-col>
-            </v-row>
+        </v-row>
     </v-container>
 </template>
+
+
 
