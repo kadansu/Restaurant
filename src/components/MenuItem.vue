@@ -41,7 +41,7 @@ const menuStore = useMenuStore()
                 </v-card-text>
                     <v-card-actions>
                         <v-btn color="lime-accent-4" variant="elevated">Order</v-btn>
-                         <v-btn color="lime-accent-4" to =" /Menu">Back</v-btn>
+                         <v-btn color="lime-accent-4" variant="elevated" to =" //menu">Back</v-btn>
                     </v-card-actions>
                 </v-card>
                    <v-card class="pa-6 mt-3 rounded-lg">
