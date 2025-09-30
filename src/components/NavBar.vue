@@ -1,5 +1,5 @@
 <script setup>
-const isLoggedIn = JSON.parse(localStorage.getitem("isLoggedIn")); // This should be dynamically set based on actual login status   
+const isLoggedIn = JSON.parse(localStorage.getItem("isLoggedIn")); // This should be dynamically set based on actual login status   
 
 </script>
 <template>  
