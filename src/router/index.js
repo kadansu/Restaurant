@@ -9,6 +9,8 @@ import Orders from '@/components/Orders.vue'
 import Reservation from '@/components/Reservation.vue'
 import SignUp from '@/components/SignUp.vue'
 import UserProfile from '@/components/UserProfile.vue'
+import Admin from '@/components/Admin.vue'  
+
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -58,6 +60,11 @@ const router = createRouter({
       path: '/userprofile',
       component: UserProfile,   
 
+    },
+    {
+      name: 'Admin',
+      path: '/admin',
+      component: Admin,
     }
 
   ],
